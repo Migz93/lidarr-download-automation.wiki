@@ -1,1 +1,4 @@
-Placeholder
+This mode will only download albums/EPs/singles/ect that you have actually set to monitored within Lidarr.
+This is the preferred mode to use, with this option the script will grab a list of all artists in Lidarr, check the artists last album and attempt to find the Deezer ID from this data. If it fails and the 'EnableFuzzyAlbumSearch' parameter is 'True' then it will fall back to carrying out a fuzzy search of Deezer using the Artist Name & Last Album Name. If it's still unable to find a Deezer ID then the artist will be saved to the SkipLog file configured in config.
+
+It will only download the amount of albums configured under 'WantedAlbumsAmount' each time that the script runs, so for your initial run of a large amount of albums, you may want to temporarily set this number much higher then the default of 10.
