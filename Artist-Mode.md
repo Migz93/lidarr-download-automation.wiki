@@ -1,1 +1,2 @@
-Placeholder
+This mode will download everything by the artist that Deezer provides, so you can end up with a lot of unwanted albums/EPs/singles/ect.
+With this option the script will check all artists, check their last album and attempt to find the Deezer ID from this data. If it fails then it will fall back to carrying out a fuzzy search of Deezer using the Artist Name & Last Album Name. If it's still unable to find a Deezer ID then the artist will be saved to the SkipLog file configured in config.
