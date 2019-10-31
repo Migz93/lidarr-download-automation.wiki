@@ -54,13 +54,13 @@ Below are the default options along with an explanation of what they are.
 `SkipLogName="skipped.csv"`
 * Set to True to delete files and empty folders that cannot be imported by "Lidarr" AppProcess  ".lrc" & ".jpg" files <br>
 `CannotImport="False"`
-* When set to True, SMLoadr downloads directory contents is purged on initialization <br>
+* When set to True, downloader downloads directory contents is purged on initialization <br>
 `CleanStart="False"`
 * Specify which app to use for processing. ('Lidarr', 'External', 'AllDownloads', "None') <br>
 `AppProcess="Lidarr"`
-* Timeout for SMLoadr to stop it sticking on a single artist. Valid units of time are 's' for seconds, 'm' for minutes, 'h' for hours or 'd' for days. <br>
+* Timeout for downloader to stop it sticking on a single artist. Valid units of time are 's' for seconds, 'm' for minutes, 'h' for hours or 'd' for days. <br>
 `Timeout="5m"`
-* Mode to choose what to passthrough to SMLoadr, "wanted" gets only the albums that are marked as monitored in Lidarr, "artist" will just passthrough the artist. (wanted,artist) <br>
+* Mode to choose what to passthrough to downloader, "wanted" gets only the albums that are marked as monitored in Lidarr, "artist" will just passthrough the artist. (wanted,artist) <br>
 `Mode="wanted"`
 
 # AppProcess Descriptions
