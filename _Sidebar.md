@@ -1,6 +1,6 @@
 **General**
 1. [About](About)
-2. [Requirements](Requirements)
+2. [Dependencies](Dependencies)
 3. [Config File](Config-File)
 
 **Modes**
