@@ -18,8 +18,6 @@ Below are the default options along with an explanation of what they are.
 `LidarrUrl="http://127.0.0.1:8686"`
 * Lidarr api key <br>
 `LidarrApiKey="08d108d108d108d108d108d108d108d1"`
-* Log filename <br>
-`SentToLidarrLogName="SentToLidarr.log"`
 
 # Config - Download Configurations
 * SET TO: MP3_128 or MP3_320 or FLAC - Specifies the initial target download quality <br>
